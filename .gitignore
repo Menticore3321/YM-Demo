@@ -4,3 +4,11 @@ node_modules/
 .vscode/
 .idea/
 scratch/
+.agents/
+.agent/
+.claude/
+skills/
+*.skill
+.env
+.env.*
+!.env.example
